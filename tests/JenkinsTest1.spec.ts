@@ -11,7 +11,7 @@ test("Test 1", async ({ page }) => {
   console.log("Ending Test 1 ");
 });
 
-test("Test 2 @QA", async ({ page }) => {
+test("Test 2 ", async ({ page }) => {
   console.log("Starting Test 2 ");
   await page.goto("https://google.com/");
   console.log(await page.title());
